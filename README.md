@@ -6,8 +6,8 @@
 
 ## 🔭 I’m currently working on
 
-* Building beginner Cyber Security projects
-* Completing a Cyber Security Internship
+* Building Cyber Security projects
+  
 
 ## 🌱 I’m currently learning
 
