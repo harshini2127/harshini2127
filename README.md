@@ -101,9 +101,9 @@ I'm interested in **Full Stack Development, Artificial Intelligence, Cybersecuri
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshini2127&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=harshini2127&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshini2127&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=harshini2127&layout=compact&theme=tokyonight&hide_border=true)
 
 ## 📫 Connect With Me
 
